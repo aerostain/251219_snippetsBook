@@ -1,0 +1,38 @@
+project:
+ type: book
+
+book: 
+ title: "Snippets Book" 
+ author: "Rick"
+ date: "2025-12-19"
+
+ chapters:
+  - index.qmd
+  - part: "I. Quarto"
+    chapters:
+     - Quarto/Init.qmd
+     - Quarto/Book.qmd
+     - Quarto/Web.qmd
+  - part: "II. UML"
+    chapters:
+     - Uml/Init.qmd
+  - part: "III. Git"
+    chapters:
+     - Git/Init.qmd
+  - part: "VI. Ubuntu"
+    chapters:
+     - Ubuntu/Init.qmd
+  - part: "V. Postgres"
+    chapters:
+     - Postgres/Init.qmd
+
+format:
+ html:
+
+  css:
+   - https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap
+   - https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css
+   - https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css
+   - style.css
+
+  toc: true
